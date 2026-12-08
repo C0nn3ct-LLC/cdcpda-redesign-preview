@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CDCPDA — Preserving the Central District. Building its future. | Seattle</title>
+  <meta name="description" content="The Central District Community Preservation &amp; Development Authority preserves and enhances Seattle's historic Central District — stewarding the McKinney Center for Community &amp; Economic Development at 2120 S Jackson St.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Password gate: private design preview. Password is shared with the client by email. -->
+  <div class="gate" id="gate" role="dialog" aria-modal="true" aria-labelledby="gate-heading">
+    <div class="gate-card">
+      <p class="gate-eyebrow">Connect LLC · Design preview</p>
+      <h1 id="gate-heading">CDCPDA — redesigned homepage preview</h1>
+      <p>This is a private preview prepared for the Central District Community Preservation &amp; Development Authority. Please enter the password from our email to view it.</p>
+      <form class="gate-form" id="gate-form">
+        <label class="visually-hidden" for="gate-password">Password</label>
+        <input type="password" id="gate-password" name="password" placeholder="Enter password" autocomplete="off" required>
+        <button class="button button-primary" type="submit">View preview</button>
+      </form>
+      <p class="gate-error" id="gate-error" role="alert" hidden>That password didn't match. Please check the email from Connect LLC and try again.</p>
+    </div>
+  </div>
+
+  <!-- Utility bar -->
+  <div class="utility-bar">
+    <div class="container utility-bar-inner">
+      <p class="utility-bar-text">Preserving Seattle's historic Central District · Established 2019</p>
+      <div class="utility-bar-links">
+        <span>2120 S Jackson St, Seattle</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="CDCPDA — home">
+        <svg class="brand-mark" width="44" height="44" viewBox="0 0 44 44" aria-hidden="true">
+          <rect x="4" y="18" width="14" height="22" fill="#1d4e5f"/>
+          <rect x="20" y="8" width="14" height="32" fill="#b7791f"/>
+          <rect x="34" y="24" width="6" height="16" fill="#7fa88f"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">CDCPDA</span>
+          <span class="brand-sub">Central District</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#mckinney">McKinney Center</a></li>
+          <li><a href="#rent">Rent Space</a></li>
+          <li><a href="#history">History</a></li>
+          <li><a href="#business">Doing Business</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="search-button" type="button" aria-expanded="false" aria-controls="site-search" aria-label="Search this site">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <circle cx="9" cy="9" r="6.5" stroke="currentColor" stroke-width="2"/>
+            <line x1="14" y1="14" x2="18.5" y2="18.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <span class="search-button-label">Search</span>
+        </button>
+        <a class="button button-primary button-small" href="#give">Donate</a>
+      </div>
+    </div>
+
+    <!-- Site search -->
+    <div class="site-search" id="site-search" hidden>
+      <div class="container">
+        <label class="visually-hidden" for="search-input">Search CDCPDA's programs and pages</label>
+        <input type="search" id="search-input" placeholder="Search programs, rentals, history, records…" autocomplete="off">
+        <div class="search-results" id="search-results" role="listbox" aria-label="Search results"></div>
+        <p class="search-hint">Try “rent space”, “McKinney”, “donate”, or “records”.</p>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="top" aria-labelledby="hero-heading">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">A state-chartered public organization · Seattle</p>
+          <h1 id="hero-heading">Preserving the past. Building the future of the Central District.</h1>
+          <p class="lead">The Central District Community Preservation &amp; Development Authority preserves and enhances Seattle's historic Central District — stewarding the McKinney Center for Community &amp; Economic Development as a hub for learning, working, and celebrating.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#rent">Rent space</a>
+            <a class="button button-outline" href="#give">Donate</a>
+          </div>
+          <dl class="hero-stats">
+            <div class="hero-stat">
+              <dt>Established by the WA State Legislature</dt>
+              <dd>2019</dd>
+            </div>
+            <div class="hero-stat">
+              <dt>McKinney Center</dt>
+              <dd>2120 S Jackson St</dd>
+            </div>
+            <div class="hero-stat">
+              <dt>Community hub since</dt>
+              <dd>1974</dd>
+            </div>
+          </dl>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <svg viewBox="0 0 520 460" role="presentation">
+            <circle cx="400" cy="100" r="58" fill="#D9A441"/>
+            <circle cx="400" cy="100" r="82" fill="#D9A441" opacity="0.18"/>
+            <rect x="60" y="180" width="110" height="220" fill="#7FA88F"/>
+            <rect x="190" y="120" width="130" height="280" fill="#EFE3D2"/>
+            <rect x="340" y="200" width="110" height="200" fill="#2A6B7E"/>
+            <g fill="#1D4E5F">
+              <rect x="210" y="150" width="18" height="24"/>
+              <rect x="242" y="150" width="18" height="24"/>
+              <rect x="274" y="150" width="18" height="24"/>
+              <rect x="210" y="196" width="18" height="24"/>
+              <rect x="242" y="196" width="18" height="24"/>
+              <rect x="274" y="196" width="18" height="24"/>
+              <rect x="210" y="242" width="18" height="24"/>
+              <rect x="242" y="242" width="18" height="24"/>
+              <rect x="274" y="242" width="18" height="24"/>
+            </g>
+            <path d="M0 400 Q 170 350 340 405 T 520 400 V 460 H 0 Z" fill="#123240"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Audience pathways -->
+    <section class="pathways" aria-labelledby="pathways-heading">
+      <div class="container">
+        <h2 id="pathways-heading">How can we help?</h2>
+        <p class="section-intro">Choose the path that fits you — we'll take you straight to the right place.</p>
+        <ul class="pathway-grid">
+          <li>
+            <a class="pathway-card" href="#rent">
+              <span class="pathway-icon" aria-hidden="true">⌂</span>
+              <h3>I need space</h3>
+              <p>Rent event, classroom, office, or business space at the McKinney Center.</p>
+              <span class="pathway-link">Rent space →</span>
+            </a>
+          </li>
+          <li>
+            <a class="pathway-card" href="#give">
+              <span class="pathway-icon" aria-hidden="true">♥</span>
+              <h3>I want to donate</h3>
+              <p>Support the restoration and programming of the McKinney Center.</p>
+              <span class="pathway-link">Ways to give →</span>
+            </a>
+          </li>
+          <li>
+            <a class="pathway-card" href="#history">
+              <span class="pathway-icon" aria-hidden="true">✦</span>
+              <h3>I'm part of this history</h3>
+              <p>SOIC and SVI alumni stories, the centennial exhibit, and oral histories.</p>
+              <span class="pathway-link">Our history →</span>
+            </a>
+          </li>
+          <li>
+            <a class="pathway-card" href="#business">
+              <span class="pathway-icon" aria-hidden="true">○</span>
+              <h3>I do business with CDCPDA</h3>
+              <p>Procurement opportunities, public records, board materials, and meeting minutes.</p>
+              <span class="pathway-link">Doing business →</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Mission -->
+    <section class="mission" id="about" aria-labelledby="mission-heading">
+      <div class="container mission-inner">
+        <p class="eyebrow">Our mission</p>
+        <h2 id="mission-heading">Preserving the Central District's heritage — and building its future.</h2>
+        <p>We are a state-chartered public organization dedicated to preserving and enhancing Seattle's historic Central District. Established in 2019 by the Washington State Legislature, we work hand-in-hand with residents, businesses, and local organizations to shape a vibrant future for the Central District while honoring its past.</p>
+        <ul class="mission-list">
+          <li>Preserve the rich cultural heritage of our community, and mitigate the adverse effects of major public works and capital projects on the Central District</li>
+          <li>Promote sustainable economic development</li>
+          <li>Provide versatile spaces for events, classrooms, offices, and businesses</li>
+          <li>Support local businesses and entrepreneurs</li>
+          <li>Foster community engagement and empowerment</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- McKinney Center -->
+    <section class="divisions" id="mckinney" aria-labelledby="mckinney-heading">
+      <div class="container">
+        <h2 id="mckinney-heading">The McKinney Center for Community &amp; Economic Development</h2>
+        <p class="section-intro">Our home at 2120 S Jackson St, Seattle — a historic community hub, originally built during the Civil Rights era as the Seattle Opportunities Industrialization Center (SOIC).</p>
+        <div class="division-grid">
+          <article class="division-card">
+            <p class="division-number">01</p>
+            <h3>Community Economic Development</h3>
+            <p>Programs and partnerships that grow local businesses, create opportunity, and keep economic benefits in the Central District.</p>
+            <p class="division-note">Sustainable development, rooted in the community.</p>
+          </article>
+
+          <article class="division-card">
+            <p class="division-number">02</p>
+            <h3>Cultural Preservation</h3>
+            <p>Protecting the Central District's heritage — its history, its stories, and the building itself — against displacement and erasure.</p>
+            <p class="division-note">History kept alive, not paved over.</p>
+          </article>
+
+          <article class="division-card">
+            <p class="division-number">03</p>
+            <h3>A Hub for the Community</h3>
+            <p>A multipurpose facility for learning, working, and celebrating — event space, classrooms, offices, and tenant homes for community organizations.</p>
+            <p class="division-note">2120 S Jackson St, Seattle.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- What we do -->
+    <section class="programs" aria-labelledby="programs-heading">
+      <div class="container">
+        <h2 id="programs-heading">What we do</h2>
+        <p class="section-intro">Our work spans five areas — all in service of a thriving Central District.</p>
+        <div class="program-grid">
+          <article class="program-card">
+            <h3>Community Economic Development</h3>
+            <p>Programs and partnerships that build local wealth and opportunity in the Central District.</p>
+          </article>
+          <article class="program-card">
+            <h3>Cultural Preservation</h3>
+            <p>Protecting the neighborhood's heritage, history, and identity for generations to come.</p>
+          </article>
+          <article class="program-card">
+            <h3>Tenant Stewardship</h3>
+            <p>A home at the McKinney Center for community organizations, with a tenant directory and clear rental information.</p>
+          </article>
+          <article class="program-card">
+            <h3>Event Programming</h3>
+            <p>Events and programming that bring the community together at the McKinney Center.</p>
+          </article>
+          <article class="program-card">
+            <h3>Public Engagement</h3>
+            <p>Open, transparent engagement with the community we serve — including board materials and public records.</p>
+          </article>
+          <article class="program-card" id="rent">
+            <h3>Rent Space</h3>
+            <p>Versatile space for events, classrooms, offices, and businesses. Ask us about rooms, capacities, and rates — and book a tour.</p>
+            <span class="program-tag">Inquire below</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- History -->
+    <section class="impact" id="history" aria-labelledby="history-heading">
+      <div class="container">
+        <h2 id="history-heading">A beacon in the community</h2>
+        <p class="section-intro">The building has been an integral part of vocational training, employment, and community advancement since 1974.</p>
+        <dl class="impact-grid">
+          <div class="impact-stat">
+            <dt>Seattle Opportunities Industrialization Center (SOIC)</dt>
+            <dd>1974</dd>
+            <p>The building's story begins — vocational training and community advancement.</p>
+          </div>
+          <div class="impact-stat">
+            <dt>Seattle Vocational Institute (SVI)</dt>
+            <dd>Legacy</dd>
+            <p>Generations trained here — alumni voices carry the story forward.</p>
+          </div>
+          <div class="impact-stat">
+            <dt>CDCPDA established by the WA State Legislature</dt>
+            <dd>2019</dd>
+            <p>Created to preserve the Central District and steward the McKinney Center.</p>
+          </div>
+          <div class="impact-stat">
+            <dt>McKinney Center today</dt>
+            <dd>Now</dd>
+            <p>Restoration and renewal — a 21st-century hub for the community.</p>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Doing business -->
+    <section class="give" id="business" aria-labelledby="business-heading">
+      <div class="container">
+        <h2 id="business-heading">Doing business with CDCPDA</h2>
+        <p class="section-intro">As a public authority, we operate in the open. Find procurement opportunities, public records, board materials, and meeting minutes here.</p>
+        <div class="give-grid">
+          <article class="give-card">
+            <h3>Procurement</h3>
+            <p>Active RFPs and contracting opportunities with the CDCPDA.</p>
+          </article>
+          <article class="give-card">
+            <h3>Public Records</h3>
+            <p>Request and access public records from the CDCPDA.</p>
+          </article>
+          <article class="give-card">
+            <h3>Board Materials</h3>
+            <p>Board meeting agendas, minutes, and materials.</p>
+          </article>
+          <article class="give-card">
+            <h3>Meeting Minutes</h3>
+            <p>Minutes and agendas from public board meetings.</p>
+          </article>
+        </div>
+        <div class="give-details" id="give">
+          <p><strong>Donate:</strong> Your gift supports the restoration of the McKinney Center and its community programming. Donations are processed through our fundraising partners.</p>
+          <p><strong>Stay involved:</strong> Join the newsletter for event announcements, tenant news, and community updates.</p>
+          <p><a class="button button-primary" href="https://centraldistrictcpda.org/">Donate on centraldistrictcpda.org</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact-inner">
+        <div class="contact-info">
+          <h2 id="contact-heading">Contact CDCPDA</h2>
+          <p>We'd love to hear from you — whether you need space, want to support the work, or want to get involved.</p>
+          <address>
+            <p><strong>Central District Community Preservation &amp; Development Authority</strong><br>
+            McKinney Center for Community &amp; Economic Development<br>
+            2120 S Jackson St<br>
+            Seattle</p>
+            <p>General inquiries: <a href="mailto:info@cdcpda.org">info@cdcpda.org</a><br>
+            Website redesign RFP: <a href="mailto:tschipper@cdcpda.org">Tatjana Schipper, tschipper@cdcpda.org</a></p>
+          </address>
+        </div>
+        <form class="contact-form" id="contact-form" novalidate>
+          <h3>Send us a message</h3>
+          <div class="form-row">
+            <label for="form-name">Your name</label>
+            <input type="text" id="form-name" name="name" required autocomplete="name">
+          </div>
+          <div class="form-row">
+            <label for="form-email">Email</label>
+            <input type="email" id="form-email" name="email" required autocomplete="email">
+          </div>
+          <div class="form-row">
+            <label for="form-topic">Topic</label>
+            <select id="form-topic" name="topic">
+              <option>Renting space</option>
+              <option>Donations</option>
+              <option>Events</option>
+              <option>Doing business / procurement</option>
+              <option>History &amp; alumni</option>
+              <option>Something else</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="form-message">Message</label>
+            <textarea id="form-message" name="message" rows="4" required></textarea>
+          </div>
+          <button class="button button-primary" type="submit">Send message</button>
+          <p class="form-note" id="form-note" role="status"></p>
+          <p class="form-preview-note">Preview form — connects to CDCPDA's form platform at launch.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="footer-logo">CDCPDA</p>
+        <p>Preserving the past. Building the future of the Central District.</p>
+        <p>McKinney Center for Community &amp; Economic Development · 2120 S Jackson St, Seattle</p>
+        <p><a href="mailto:info@cdcpda.org">info@cdcpda.org</a></p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#mckinney">McKinney Center</a></li>
+          <li><a href="#rent">Rent Space</a></li>
+          <li><a href="#business">Doing Business</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="https://centraldistrictcpda.org/">centraldistrictcpda.org</a></li>
+        </ul>
+      </nav>
+      <p class="footer-legal">© 2026 Central District Community Preservation &amp; Development Authority · <a href="https://centraldistrictcpda.org/">Privacy Policy</a></p>
+      <p class="footer-preview">Design preview prepared by Connect LLC for CDCPDA's website redesign RFP — this is a sample homepage, not the live centraldistrictcpda.org.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
