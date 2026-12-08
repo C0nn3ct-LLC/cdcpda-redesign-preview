@@ -663,6 +663,9 @@ section { padding-block: 3.5rem; }
   /* Small phones: search hides so brand + menu + Donate all fit in the header */
   .search-button { display: none; }
   .site-search { display: none; }
+  /* Brand sub hides on small phones — "CDCPDA" + mark is enough, full name is in the footer */
+  .brand-sub { display: none; }
+  .button-small { white-space: nowrap; }
   /* Hero buttons go full-width and stacked — easy thumb targets */
   .hero-actions { flex-direction: column; }
   .hero-actions .button { width: 100%; text-align: center; }
